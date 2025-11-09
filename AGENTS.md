@@ -5,7 +5,8 @@
 - Test (dry run): `./cleanupmac.sh --preview`
 - Make executable: `chmod +x cleanupmac.sh`
 - Lint: `shellcheck cleanupmac.sh` (if shellcheck installed)
-- No formal build process; script is standalone.
+- Unit tests: `bats test_cleanupmac.bats` (if bats installed)
+- CI: GitHub Actions workflow in .github/workflows/ci.yml
 
 ## Code Style Guidelines
 - Shebang: Use `#!/bin/bash` for all scripts.

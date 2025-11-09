@@ -13,3 +13,10 @@ Thumbs.db
 # Temp files
 *.tmp
 *.temp
+
+# Nuzli's Special files
+FINAL_ENHANCEMENT_REPORT.md
+SECURITY_STABILITY_EVALUATION.md
+TASKS.md
+PRD.md
+ERD.md

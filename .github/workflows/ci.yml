@@ -1,0 +1,24 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  lint:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ShellCheck
+        run: brew install shellcheck
+      - name: Run ShellCheck
+        run: shellcheck cleanupmac.sh
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make executable
+        run: chmod +x cleanupmac.sh
+      - name: Install Bats
+        run: brew install bats-core
+      - name: Run Bats Tests
+        run: bats test_cleanupmac.bats
+      - name: Dry Run Test
+        run: ./cleanupmac.sh --preview
